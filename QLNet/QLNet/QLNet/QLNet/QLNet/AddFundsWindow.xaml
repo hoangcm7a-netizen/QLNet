@@ -1,0 +1,42 @@
+﻿<Window x:Class="QLNet.AddFundsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QLNet"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Title="AddFundsWindow" Height="450" Width="800">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Name="tbAccountInfo" Text="Nạp tiền cho: [Tên]" Grid.Row="0" Grid.ColumnSpan="2" Margin="5" FontSize="14" FontWeight="Bold"/>
+        <TextBlock Name="tbCurrentBalance" Text="Số dư hiện tại: 0 VND" Grid.Row="1" Grid.ColumnSpan="2" Margin="5,0,5,15" FontStyle="Italic"/>
+
+        <TextBlock Text="Số tiền nạp (VND):" Grid.Row="2" Grid.Column="0" Margin="5" VerticalAlignment="Center"/>
+        <TextBox Name="txtAmount" Grid.Row="2" Grid.Column="1" Margin="5" Height="24"/>
+
+        <StackPanel Grid.Row="3" Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Left" Margin="5,10,0,10">
+            <Button Content="10,000" Width="60" Margin="0,0,5,0" Click="QuickAddButton_Click" Tag="10000"/>
+            <Button Content="20,000" Width="60" Margin="0,0,5,0" Click="QuickAddButton_Click" Tag="20000"/>
+            <Button Content="50,000" Width="60" Margin="0,0,5,0" Click="QuickAddButton_Click" Tag="50000"/>
+            <Button Content="100,000" Width="60" Margin="0,0,5,0" Click="QuickAddButton_Click" Tag="100000"/>
+            <Button Content="200,000" Width="60" Margin="0,0,5,0" Click="QuickAddButton_Click" Tag="200000"/>
+            <Button Content="500,000" Width="60" Margin="0,0,5,0" Click="QuickAddButton_Click" Tag="500000"/>
+        </StackPanel>
+        <StackPanel Grid.Row="4" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom">
+            <Button Name="btnConfirm" Content="Xác nhận nạp" Width="120" Height="30" Margin="5,0,10,0" IsDefault="True" Click="btnConfirm_Click"/>
+            <Button Name="btnCancel" Content="Hủy" Width="100" Height="30" IsCancel="True" Click="btnCancel_Click"/>
+        </StackPanel>
+        </Grid>
+</Window>

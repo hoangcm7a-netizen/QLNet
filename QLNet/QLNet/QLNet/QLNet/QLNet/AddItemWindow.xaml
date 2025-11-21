@@ -1,0 +1,26 @@
+﻿<Window x:Class="QLNet.AddItemWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QLNet"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Title="Thêm vật phẩm" Height="450" Width="800">
+    <StackPanel Margin="20">
+        <Label Content="Tên Vật Phẩm:"/>
+        <TextBox Name="txtTenVatPham" Margin="0,0,0,10"/>
+        <Label Content="Loại Vật Phẩm (Đồ ăn, Nước uống...):"/>
+        <TextBox Name="txtLoaiVatPham" Margin="0,0,0,10"/>
+        <Label Content="Mô Tả:"/>
+        <TextBox Name="txtMoTa" Margin="0,0,0,10"/>
+        <Label Content="Đơn Giá (VND):"/>
+        <TextBox Name="txtDonGia" Margin="0,0,0,10"/>
+        <Label Content="Số Lượng:"/>
+        <TextBox Name="txtSoLuong" Margin="0,0,0,20"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Name="btnSave" Content="Lưu" Width="80" Height="25" Click="btnSave_Click"/>
+            <Button Name="btnCancel" Content="Hủy" Width="80" Height="25" Margin="10,0,0,0" IsCancel="True" Click="btnCancel_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

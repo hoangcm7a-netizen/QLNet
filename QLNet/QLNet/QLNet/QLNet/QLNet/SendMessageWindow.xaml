@@ -1,0 +1,29 @@
+﻿<Window x:Class="QLNet.SendMessageWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QLNet"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Title="SendMessageWindow" Height="450" Width="800">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Name="tbRecipient" Text="Gửi tới: [Tên]" Grid.Row="0" Margin="5" FontSize="14" FontWeight="Bold"/>
+
+        <TextBox Name="txtMessage" Grid.Row="1" Margin="5"
+                 TextWrapping="Wrap"
+                 AcceptsReturn="True"
+                 VerticalScrollBarVisibility="Auto"/>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,10,0,0">
+            <Button Name="btnSend" Content="Gửi" Width="100" Height="30" Margin="5,0,10,0" IsDefault="True" Click="btnSend_Click"/>
+            <Button Name="btnClose" Content="Đóng" Width="100" Height="30" IsCancel="True" Click="btnClose_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
